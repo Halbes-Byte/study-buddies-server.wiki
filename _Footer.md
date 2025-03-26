@@ -1,0 +1,1 @@
+Study Buddies © 2024/2025 by[ Halbes Byte ](https://github.com/Halbes-Byte)is licensed under CC BY-NC-SA 4.0
