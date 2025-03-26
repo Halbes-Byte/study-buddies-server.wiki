@@ -34,6 +34,6 @@ To streamline the deployment process, we provide Docker support:
 
 ## Quick Links
 
-- [API Documentation](#API Documentation): Access comprehensive documentation for our API endpoints. This will help you understand how to interact with the server programmatically.
+- [API Documentation](https://github.com/Halbes-Byte/study-buddies-server/wiki/API-Documentation): Access comprehensive documentation for our API endpoints. This will help you understand how to interact with the server programmatically.
 
 We hope this wiki helps you get started with the Study Buddies backend server. If you have any questions or need further assistance, feel free to reach out!
